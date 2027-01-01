@@ -3,3 +3,4 @@
 ## Anggota
 
 1. Rizky Taupik Hidayat
+2. As'syifa Ramdani | 2406011
